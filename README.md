@@ -15,3 +15,9 @@ I am learning Git and GitHub from scratch.
 - GitHub
 - Python
 - SQL
+
+## My Profile
+
+- Learning: Git and GitHub
+- Career Goal: Data Engineer
+- Skills: Python, SQL, Snowflake, AWS
